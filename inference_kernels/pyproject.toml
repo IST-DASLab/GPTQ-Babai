@@ -1,0 +1,13 @@
+[project]
+name = "ssqr"
+version = "1.0.0"
+dependencies = ["ninja", "torch"]
+authors = [{name = "Elvir Crncevic", email = "elvircrn@gmail.com"}]
+license = "Apache-2.0"
+
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
